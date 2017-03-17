@@ -11,14 +11,11 @@ The aim of this page is discus the goals of a mooted Docker based "Sovereign 2".
 * Hard to choose what components to install.
 * Components are not isolated. 
 
-# Goals Of Sovereign 2
-
-* Reduce coupling and complexity by using Docker as the common unit of packaging deployment.
-* Use environment variables for configuration.
-
-# How?
+# Architecture Of Sovereign 2
 
 Create a platform to run Docker packaged applications. The platform is a single server that has UFW (security), LetsEncrypt  (certs) and Nginx (HTTP/S routing) installed on it. It runs multiple components each within a single container.
+
+![](https://github.com/alexec/sovereign/blob/master/Sovereign%202.png?raw=true)
 
 # How Does This Address Those Issues?
 
